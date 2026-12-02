@@ -1,25 +1,25 @@
 # 00981A 每日選股報告
 
-日期：2026-11-30
+日期：2026-12-02
 
 ## 1. 今日系統狀況
 
-- 00981A 持股數：51
+- 00981A 持股數：53
 - A：5
 - B：0
-- C：21
-- D：25
+- C：18
+- D：30
 - Market Regime：Risk Off
 
 ## 2. A組
 
-|   Rank |   代號 | 股票    |   RS20 |   RS Accel | ETF Flow   | 評價   |
-|-------:|-------:|:--------|-------:|-----------:|:-----------|:-------|
-|      1 |   3661 | 世芯-KY |    100 |       0.21 | Neutral    | 強     |
-|      2 |   2618 | 長榮航  |     98 |      -0.04 | Heavy Buy  | 強     |
-|      3 |   3665 | 貿聯-KY |     96 |       0.31 | Neutral    | 強     |
-|      4 |   2454 | 聯發科  |     94 |       0.06 | Heavy Buy  | 強     |
-|      5 |   2345 | 智邦    |     92 |       0.25 | Neutral    | 強     |
+|   Rank |   代號 | 股票   |   RS20 |   RS Accel | ETF Flow   | 評價   |
+|-------:|-------:|:-------|-------:|-----------:|:-----------|:-------|
+|      1 |   2313 | 華通   |    100 |       0.21 | Neutral    | 強     |
+|      2 |   3105 | 穩懋   |     96 |      -0.2  | Neutral    | 強     |
+|      3 |   6223 | 旺矽   |     94 |       0.13 | Neutral    | 強     |
+|      4 |   6271 | 同欣電 |     92 |       0    | Neutral    | 強     |
+|      5 |   2330 | 台積電 |     83 |      -0.01 | Neutral    | 可觀察 |
 
 ## 3. B組
 
@@ -30,14 +30,14 @@
 
 ### Priority 1
 
-- 3661 世芯-KY
-- 2618 長榮航
-- 3665 貿聯-KY
+- 2313 華通
+- 3105 穩懋
+- 6223 旺矽
 
 ### Priority 2
 
-- 2454 聯發科
-- 2345 智邦
+- 6271 同欣電
+- 2330 台積電
 
 ### Watchlist
 
@@ -45,35 +45,35 @@
 
 ## 5. 深度分析
 
-## 3661 世芯-KY
+## 2313 華通
 
 - Setup：A
 - RS20：100
 - RS Accel：+0.21
 - ETF Flow：Neutral
-- OSC：10.19 → 32.63
+- OSC：8.37 → 9.88
 - OSC Expansion：True
 - MA20上彎價：Already Up
 - 判斷：強
 
-## 2618 長榮航
-
-- Setup：A
-- RS20：98
-- RS Accel：-0.04
-- ETF Flow：Heavy Buy
-- OSC：-0.29 → 0.09
-- OSC Expansion：True
-- MA20上彎價：Already Up
-- 判斷：強
-
-## 3665 貿聯-KY
+## 3105 穩懋
 
 - Setup：A
 - RS20：96
-- RS Accel：+0.31
+- RS Accel：-0.20
 - ETF Flow：Neutral
-- OSC：61.99 → 69.37
+- OSC：12.98 → 18.78
+- OSC Expansion：True
+- MA20上彎價：Already Up
+- 判斷：強
+
+## 6223 旺矽
+
+- Setup：A
+- RS20：94
+- RS Accel：+0.13
+- ETF Flow：Neutral
+- OSC：121.27 → 131.08
 - OSC Expansion：True
 - MA20上彎價：Already Up
 - 判斷：強
@@ -81,9 +81,9 @@
 
 ## 回測索引
 
-- Date：2026-11-30
+- Date：2026-12-02
 - A Count：5
 - B Count：0
-- Priority 1：3661, 2618, 3665
-- Priority 2：2454, 2345
+- Priority 1：2313, 3105, 6223
+- Priority 2：6271, 2330
 - Watchlist：

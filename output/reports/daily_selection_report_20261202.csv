@@ -1,0 +1,11 @@
+﻿Group,Rank,代號,股票,RS20,RS Accel,ETF Flow,評價,OSC翻正價,MA20上彎價,距離現價
+A,1,2313,華通,100,+0.21,Neutral,強,,,
+A,2,3105,穩懋,96,-0.20,Neutral,強,,,
+A,3,6223,旺矽,94,+0.13,Neutral,強,,,
+A,4,6271,同欣電,92,+0.00,Neutral,強,,,
+A,5,2330,台積電,83,-0.01,Neutral,可觀察,,,
+Priority1,1,2313,華通,100,+0.21,Neutral,強,,,
+Priority1,2,3105,穩懋,96,-0.20,Neutral,強,,,
+Priority1,3,6223,旺矽,94,+0.13,Neutral,強,,,
+Priority2,4,6271,同欣電,92,+0.00,Neutral,強,,,
+Priority2,5,2330,台積電,83,-0.01,Neutral,可觀察,,,
